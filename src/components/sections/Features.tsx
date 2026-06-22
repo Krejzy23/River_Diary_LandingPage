@@ -6,7 +6,7 @@ function Features() {
   return (
     <section id="features" className="mx-auto max-w-6xl px-5 py-16 md:px-8 lg:py-20">
       <SectionHeader
-        eyebrow="Funkce aplikace"
+        eyebrow="#Funkce aplikace"
         title="Postaveno pro skutečné sjezdy řek"
         text="Vodácký deník se soustředí na praktické záznamy sjezdů, ne na sociální sítě nebo veřejné profily."
       />

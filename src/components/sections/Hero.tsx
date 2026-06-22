@@ -9,7 +9,7 @@ function Hero() {
       <div>
         <p className="inline-flex items-center gap-2 rounded-full border border-line bg-white px-4 py-2 text-sm font-black uppercase tracking-wide text-river shadow-soft">
           <Waves size={17} strokeWidth={2.5} />
-          Podpůrná stránka pro Google Play
+          Podpůrná stránka pro mobilní aplikaci
         </p>
         <h1 className="mt-6 text-5xl font-black leading-[1.02] text-ink sm:text-6xl">
           {appName} ukládá sjezdy, trasy a vodní stavy na jednom místě.

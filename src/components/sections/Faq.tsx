@@ -5,7 +5,7 @@ function Faq() {
   return (
     <section id="faq" className="mx-auto max-w-4xl px-5 py-16 md:px-8 lg:py-20">
       <SectionHeader
-        eyebrow="Časté dotazy"
+        eyebrow="#Časté dotazy"
         title="Poznámky pro kontrolu a podporu"
         text="Krátké odpovědi pro testery, kontrolu aplikace a uživatele hledající informace o soukromí."
       />
