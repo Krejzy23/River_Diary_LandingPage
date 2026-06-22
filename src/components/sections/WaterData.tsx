@@ -7,9 +7,9 @@ function WaterData() {
     <section id="water-data" className="bg-white/70 py-16 lg:py-20">
       <div className="mx-auto max-w-6xl px-5 md:px-8">
         <SectionHeader
-          eyebrow="Water data"
-          title="Water levels are context, not a guarantee"
-          text="The app combines open hydrology data with manually maintained paddling limits to provide an orientation aid."
+          eyebrow="Vodní data"
+          title="Vodočty dávají kontext, ne konečné rozhodnutí."
+          text="Aplikace kombinuje otevřená aktuální hydrologická data s ručně udržovanými vodáckými limity pro orientační podporu rozhodování a sjízdnosti vybraných úseků řek."
         />
         <div className="mt-10 grid gap-5 md:grid-cols-3">
           {waterDataItems.map((item) => (

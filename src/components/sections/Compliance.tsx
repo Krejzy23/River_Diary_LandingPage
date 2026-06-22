@@ -6,9 +6,9 @@ function Compliance() {
   return (
     <section id="privacy-ready" className="mx-auto max-w-6xl px-5 py-16 md:px-8 lg:py-20">
       <SectionHeader
-        eyebrow="Privacy controls"
-        title="Public URLs for app review and user support"
-        text="These pages are intended for the Google Play Console privacy policy and account deletion fields."
+        eyebrow="Soukromí a data"
+        title="Veřejné odkazy pro kontrolu aplikace a podporu uživatelů"
+        text="Tyto stránky jsou určené pro pole zásad soukromí a mazání účtu v Google Play Console."
       />
       <div className="mt-10 grid gap-5 md:grid-cols-3">
         {complianceLinks.map((link) => {

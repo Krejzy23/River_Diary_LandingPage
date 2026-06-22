@@ -7,99 +7,101 @@ function PrivacyPolicyPage() {
   return (
     <LegalSection
       id="privacy"
-      eyebrow="Last updated: June 22, 2026"
-      title="Privacy Policy"
-      intro={`This Privacy Policy explains how ${appName} handles information when you use the ${appName} mobile application.`}
+      eyebrow="Naposledy aktualizováno: 22. června 2026"
+      title="Zásady ochrany soukromí"
+      intro={`Tyto zásady ochrany soukromí vysvětlují, jak ${appName} nakládá s informacemi při používání mobilní aplikace ${appName}.`}
     >
       <LegalHighlights />
 
-      <h2>Developer and contact</h2>
+      <h2>Vývojář a kontakt</h2>
       <p>
-        {appName} is provided by {developerName}. For privacy questions or data
-        requests, contact{" "}
+        Aplikaci {appName} poskytuje {developerName}. V případě dotazů k
+        soukromí nebo žádostí týkajících se dat napište na{" "}
         <a href={`mailto:${supportEmail}`}>{supportEmail}</a>.
       </p>
 
-      <h2>Information we collect</h2>
+      <h2>Jaké informace shromažďujeme</h2>
       <p>
-        {appName} may collect and store information you choose to add to the app,
-        including:
+        {appName} může shromažďovat a ukládat informace, které se rozhodnete do
+        aplikace přidat, včetně:
       </p>
       <ul>
-        <li>Account information, such as your email address and authentication user ID.</li>
-        <li>Trip records, such as river name, start and finish, distance, dates, boat type, difficulty and notes.</li>
-        <li>Crew details that you type into a trip record, such as crew names or nicknames.</li>
-        <li>Route coordinates that you create or save for a trip.</li>
-        <li>Water condition snapshots, such as gauge ID, station name, river name, level, flow, status, measurement time and related notes.</li>
-        <li>Exported files created by you, such as GPX files or share images, when you use export or sharing features.</li>
+        <li>Údaje o účtu, například e-mailovou adresu a identifikátor ověřeného uživatele.</li>
+        <li>Záznamy sjezdů, například název řeky, začátek a cíl, vzdálenost, datum, typ lodi, obtížnost a poznámky.</li>
+        <li>Údaje o posádce, které zadáte do záznamu sjezdu, například jména nebo přezdívky členů posádky.</li>
+        <li>Souřadnice trasy, které pro sjezd vytvoříte nebo uložíte.</li>
+        <li>Snímky podmínek na vodě, například ID vodočtu, název stanice, název řeky, stav hladiny, průtok, stav sjízdnosti, čas měření a související poznámky.</li>
+        <li>Exportované soubory vytvořené vámi, například GPX soubory nebo sdílené obrázky, když použijete funkce exportu nebo sdílení.</li>
       </ul>
 
-      <h2>How we use information</h2>
-      <p>We use your information to provide app features, including:</p>
+      <h2>Jak informace používáme</h2>
+      <p>Vaše informace používáme k poskytování funkcí aplikace, například k:</p>
       <ul>
-        <li>Saving and syncing your private paddling logbook.</li>
-        <li>Showing trip history, dashboard statistics and river trip details.</li>
-        <li>Displaying saved route points and calculating route distance.</li>
-        <li>Attaching water gauge context to trips.</li>
-        <li>Creating GPX exports or share cards when requested by you.</li>
+        <li>ukládání a synchronizaci vašeho soukromého vodáckého deníku,</li>
+        <li>zobrazování historie sjezdů, statistik v přehledu a detailů sjezdu,</li>
+        <li>zobrazování uložených bodů trasy a výpočtu délky trasy,</li>
+        <li>připojování kontextu vodočtu ke sjezdům,</li>
+        <li>vytváření GPX exportů nebo sdílených karet, pokud o ně požádáte.</li>
       </ul>
 
-      <h2>Water data and external sources</h2>
+      <h2>Vodní data a externí zdroje</h2>
       <p>
-        {appName} uses CHMI open hydrology data to show current or recent river
-        levels and flows where available. This water data is used for app
-        functionality and trip context. It is informational and does not
-        guarantee safe paddling conditions.
+        {appName} používá otevřená hydrologická data ČHMÚ k zobrazení
+        aktuálních nebo nedávných stavů hladin a průtoků tam, kde jsou
+        dostupná. Tato vodní data slouží pro funkce aplikace a kontext sjezdu.
+        Jsou pouze informativní a nezaručují bezpečné podmínky pro plavbu.
       </p>
 
-      <h2>Storage and service providers</h2>
+      <h2>Ukládání a poskytovatelé služeb</h2>
       <p>
-        {appName} uses Firebase services from Google for authentication and
-        cloud database storage. Your account and trip data are associated with
-        your signed-in user account so they can be synced when you sign in.
+        {appName} používá služby Firebase od Googlu pro přihlašování a
+        cloudové uložení databáze. Váš účet a data sjezdů jsou navázané na
+        přihlášený uživatelský účet, aby je bylo možné po přihlášení
+        synchronizovat.
       </p>
 
-      <h2>Data sharing</h2>
+      <h2>Sdílení dat</h2>
       <p>
-        We do not sell your personal information. We do not share your personal
-        information with third parties for advertising. Information may be
-        processed by service providers that operate app infrastructure, such as
-        Firebase. Data may also be shared when you choose to export or share a
-        trip file or image from your device.
+        Vaše osobní údaje neprodáváme. Vaše osobní údaje nesdílíme s třetími
+        stranami pro reklamní účely. Informace mohou zpracovávat poskytovatelé
+        služeb, kteří provozují infrastrukturu aplikace, například Firebase.
+        Data mohou být také sdílena, pokud se rozhodnete exportovat nebo sdílet
+        soubor či obrázek sjezdu ze svého zařízení.
       </p>
 
-      <h2>Data security</h2>
+      <h2>Zabezpečení dat</h2>
       <p>
-        We use Firebase security rules and account-based access controls to
-        restrict trip records to the signed-in user account. Data is transmitted
-        using HTTPS or platform-provided secure transport where applicable.
+        Používáme bezpečnostní pravidla Firebase a přístupová oprávnění podle
+        účtu, aby byly záznamy sjezdů dostupné pouze přihlášenému
+        uživatelskému účtu. Data jsou přenášena pomocí HTTPS nebo bezpečného
+        přenosu poskytovaného platformou tam, kde je to možné.
       </p>
 
-      <h2>Data retention and deletion</h2>
+      <h2>Uchování a smazání dat</h2>
       <p>
-        Trip data is retained while your account exists or until you delete
-        individual records. You can request deletion of your account and
-        associated app data from the{" "}
-        <a href={pageUrl("delete-account/")}>Delete Account page</a>.
+        Data sjezdů uchováváme po dobu existence vašeho účtu nebo do chvíle,
+        kdy smažete jednotlivé záznamy. O smazání účtu a souvisejících dat
+        aplikace můžete požádat na stránce{" "}
+        <a href={pageUrl("delete-account/")}>Smazání účtu</a>.
       </p>
       <p>
-        Data exported by you, such as GPX files or shared images, is stored
-        outside {appName} and is not deleted from your device or from places
-        where you saved or shared it.
-      </p>
-
-      <h2>Children</h2>
-      <p>
-        {appName} is not directed to children. If you believe a child has
-        provided personal information through the app, contact us so we can
-        review and delete it where appropriate.
+        Vámi exportovaná data, například GPX soubory nebo sdílené obrázky,
+        jsou uložená mimo aplikaci {appName} a nejsou smazána z vašeho zařízení
+        ani z míst, kam jste je uložili nebo sdíleli.
       </p>
 
-      <h2>Changes to this policy</h2>
+      <h2>Děti</h2>
       <p>
-        We may update this Privacy Policy when the app, legal requirements or
-        data practices change. The updated version will be published on this
-        page with a new effective date.
+        {appName} není určen dětem. Pokud se domníváte, že dítě prostřednictvím
+        aplikace poskytlo osobní údaje, kontaktujte nás, abychom je mohli
+        prověřit a případně smazat.
+      </p>
+
+      <h2>Změny těchto zásad</h2>
+      <p>
+        Tyto zásady ochrany soukromí můžeme aktualizovat, pokud se změní
+        aplikace, právní požadavky nebo způsob nakládání s daty. Aktualizovaná
+        verze bude zveřejněna na této stránce s novým datem účinnosti.
       </p>
     </LegalSection>
   );

@@ -13,22 +13,24 @@ import {
   type LucideIcon,
 } from "lucide-react";
 
-export const appName = "River Diary";
-export const developerName = "Ales Krejzl";
+export const appName = "Vodácký deník";
+export const developerName = "Aleš Krejzl";
 export const supportEmail = "ales.krejzl@gmail.com";
 
 export const navItems = [
-  { label: "Features", id: "features" },
-  { label: "Water data", id: "water-data" },
-  { label: "Privacy", id: "privacy-ready" },
-  { label: "FAQ", id: "faq" },
+  { label: "Funkce", id: "features" },
+  { label: "Vodní data", id: "water-data" },
+  { label: "Soukromí", id: "privacy-ready" },
+  { label: "Časté dotazy", id: "faq" },
 ];
 
 export const heroPills = [
-  "Paddling logbook",
-  "CHMI water gauges",
-  "River sections",
-  "GPX route export",
+  "Vodácký deník",
+  "Vodočty ČHMÚ",
+  "Úseky českých řek",
+  "Import tras v GPX",
+  "Export tras do GPX",
+  "Sdílení sjezdů"
 ];
 
 export type Feature = {
@@ -40,23 +42,23 @@ export type Feature = {
 export const features: Feature[] = [
   {
     icon: Route,
-    title: "Trip logbook",
-    text: "Save river trips with route, distance, crew, boat type, difficulty and notes.",
+    title: "Deník sjezdů",
+    text: "Ukládejte sjezdy řek včetně trasy, kilometráže, posádky, typu lodi, obtížnosti a poznámek.",
   },
   {
     icon: Gauge,
-    title: "Water conditions",
-    text: "Attach a water gauge snapshot to a trip and keep the level, flow and station context together.",
+    title: "Podmínky na vodě",
+    text: "Ke sjezdu můžete připojit snímek vodočtu a mít hladinu, průtok i měrnou stanici pohromadě.",
   },
   {
     icon: Users,
-    title: "Crew history",
-    text: "Track who paddled with you and see your trip archive grow through the season.",
+    title: "Historie posádek",
+    text: "Sledujte, kdo s vámi jel, a nechte si během sezony růst osobní archiv sjezdů.",
   },
   {
     icon: Map,
-    title: "Map and GPX",
-    text: "Plan or save route points on a map and export trip routes as GPX files.",
+    title: "Mapa a GPX",
+    text: "Plánujte nebo ukládejte body trasy v mapě a importujte nebo exportujte projeté trasy jako GPX soubory.",
   },
 ];
 
@@ -69,79 +71,79 @@ export type WaterDataItem = {
 export const waterDataItems: WaterDataItem[] = [
   {
     icon: Waves,
-    title: "River overview",
-    text: "Popular Czech rivers are grouped by sections with quick navigability status.",
+    title: "Přehled českých řek",
+    text: "Oblíbené vodácké české řeky jsou rozdělené podle úseků s rychlým orientačním stavem sjízdnosti.",
   },
   {
     icon: CloudSun,
-    title: "Open hydrology data",
-    text: "Current levels and flows are loaded from CHMI open hydrology data where available.",
+    title: "Otevřená hydrologická data",
+    text: "Aktuální stavy hladin a průtoky se načítají z otevřených hydrologických dat ČHMÚ tam, kde jsou dostupná.",
   },
   {
     icon: CalendarDays,
-    title: "Historical context",
-    text: "Section detail includes recent water level trend data for easier trip decisions.",
+    title: "Historický kontext",
+    text: "Detail úseku obsahuje nedávný trend hladiny pro snazší rozhodování před výletem.",
   },
 ];
 
 export const complianceLinks = [
   {
     icon: FileText,
-    title: "Privacy Policy",
-    text: "Public policy describing account data, river trip records, infrastructure providers, retention and deletion.",
+    title: "Zásady ochrany soukromí",
+    text: "Veřejné zásady popisující data účtu, záznamy sjezdů, poskytovatele infrastruktury, uchování a mazání dat.",
     path: "privacy-policy/",
   },
   {
     icon: Trash2,
-    title: "Delete Account",
-    text: "Public page where users can request deletion of a River Diary account and associated app data.",
+    title: "Smazání účtu",
+    text: `Veřejná stránka, kde mohou uživatelé požádat o smazání účtu v aplikaci ${appName} a souvisejících dat.`,
     path: "delete-account/",
   },
   {
     icon: ShieldCheck,
-    title: "Google Play support",
-    text: "Clear support links for app review, privacy questions and data deletion requests.",
+    title: "Podpora pro Google Play",
+    text: "Jasné odkazy pro kontrolu aplikace, otázky k soukromí a žádosti o smazání dat.",
     path: "#faq",
   },
 ];
 
 export const faqItems = [
   {
-    question: "Is River Diary available on Google Play?",
+    question: `Je ${appName} dostupný na Google Play?`,
     answer:
-      "The Android app is prepared for Google Play testing. This support page provides the public privacy and data deletion URLs needed for review.",
+      "Android aplikace je připravená pro testování na Google Play. Tato podpůrná stránka obsahuje veřejné odkazy na zásady soukromí a smazání dat potřebné pro kontrolu aplikace.",
   },
   {
-    question: "Does River Diary sell personal data?",
+    question: `Prodává ${appName} osobní údaje?`,
     answer:
-      "No. River Diary does not sell personal information and does not share user data with third parties for advertising.",
+      `${appName} neprodává osobní údaje a nesdílí uživatelská data s třetími stranami pro reklamní účely.`,
   },
   {
-    question: "What services store app data?",
+    question: "Kde se ukládají data aplikace?",
     answer:
-      "River Diary uses Firebase services from Google for authentication and cloud database storage connected to the signed-in user account.",
+      `${appName} používá služby Firebase od Googlu pro přihlášení a cloudové uložení databáze propojené s přihlášeným uživatelským účtem.`,
   },
   {
-    question: "Can users delete their account data?",
+    question: "Mohou uživatelé smazat svůj účet a data?",
     answer:
-      "Yes. Users can request deletion of their account and associated app data through the public deletion page or by contacting support.",
+      "Ano. Uživatelé mohou požádat o smazání účtu a souvisejících dat aplikace přes veřejnou stránku pro smazání účtu nebo kontaktováním podpory.",
   },
 ];
 
 export const legalHighlights = [
   {
     icon: ShipWheel,
-    title: "User-created logbook",
-    text: "Paddlers choose which trips, crew names, route points and notes they add.",
+    title: "Uživatelský deník",
+    text: "Vodáci sami vybírají, které sjezdy, jména posádky, body trasy a poznámky do aplikace přidají.",
   },
   {
     icon: ShieldCheck,
-    title: "Private by account",
-    text: "Trip records are associated with the signed-in user account and are not public.",
+    title: "Soukromé podle účtu",
+    text: "Záznamy sjezdů jsou navázané na přihlášený uživatelský účet a nejsou veřejné.",
   },
   {
     icon: Trash2,
-    title: "Deletion request path",
-    text: "The deletion page gives users a clear way to request account and data removal.",
+    title: "Cesta k žádosti o smazání",
+    text: "Stránka pro smazání dává uživatelům jasný způsob, jak požádat o odstranění účtu a dat.",
   },
 ];

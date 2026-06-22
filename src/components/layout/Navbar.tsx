@@ -36,11 +36,11 @@ function Navbar({ currentPage }: NavbarProps) {
             href={pageUrl("privacy-policy/")}
           >
             <FileText className="mr-2" size={16} strokeWidth={2.5} />
-            Privacy
+            Soukromí
           </a>
           <a className="button-primary min-h-10 px-3 py-2 text-sm" href={pageUrl("delete-account/")}>
             <Trash2 size={16} strokeWidth={2.5} />
-            Delete data
+            Smazat data
           </a>
         </div>
       </nav>

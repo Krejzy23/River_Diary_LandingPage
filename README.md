@@ -1,14 +1,14 @@
-# River Diary promo and support page
+# Vodácký deník - promo a podpůrná stránka
 
-Vite + React + Tailwind support site for the River Diary mobile app.
+Podpůrný web ve Vite, Reactu a Tailwindu pro mobilní aplikaci Vodácký deník.
 
-## Routes
+## Trasy
 
-- `/` - app overview and support links
-- `/privacy-policy/` - public Privacy Policy URL for Google Play Console
-- `/delete-account/` - public account and data deletion request URL for Google Play Console
+- `/` - přehled aplikace a podpůrné odkazy
+- `/privacy-policy/` - veřejná URL zásad ochrany soukromí pro Google Play Console
+- `/delete-account/` - veřejná URL pro žádosti o smazání účtu a dat pro Google Play Console
 
-## Development
+## Vývoj
 
 ```sh
 npm install

@@ -8,19 +8,19 @@ function Footer() {
         <div>
           <p className="text-lg font-black text-ink">{appName}</p>
           <p className="mt-2 max-w-2xl leading-7 text-muted">
-            Paddling logbook, river trip archive and public support pages for
-            privacy and account deletion requests.
+            Vodácký deník, archiv sjezdů a veřejné podpůrné stránky pro
+            otázky k soukromí a žádosti o smazání účtu.
           </p>
           <p className="mt-4 text-sm font-bold text-muted">
-            Developer: {developerName}
+            Vývojář: {developerName}
           </p>
         </div>
         <div className="flex flex-col gap-2 text-sm font-bold">
           <a className="text-river hover:text-deepRiver" href={pageUrl("privacy-policy/")}>
-            Privacy Policy
+            Zásady ochrany soukromí
           </a>
           <a className="text-river hover:text-deepRiver" href={pageUrl("delete-account/")}>
-            Delete Account
+            Smazání účtu
           </a>
           <a className="text-river hover:text-deepRiver" href={`mailto:${supportEmail}`}>
             {supportEmail}

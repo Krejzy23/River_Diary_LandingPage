@@ -10,19 +10,19 @@ import { getCurrentPage, type Page } from "./lib/routes";
 
 const pageMeta: Record<Page, { title: string; description: string }> = {
   home: {
-    title: "River Diary - Paddling logbook and river flow support",
+    title: "Vodácký deník - deník sjezdů a podpora pro stavy vody",
     description:
-      "River Diary is a paddling logbook for river trips, crew history, routes and CHMI water gauge context.",
+      "Vodácký deník je mobilní deník pro sjezdy českých řek, posádky, trasy a kontext vodočtů ČHMÚ.",
   },
   privacy: {
-    title: "Privacy Policy - River Diary",
+    title: "Zásady ochrany soukromí - Vodácký deník",
     description:
-      "Privacy Policy for the River Diary mobile app, including account data, trip records, Firebase storage and deletion options.",
+      "Zásady ochrany soukromí pro aplikaci Vodácký deník včetně dat účtu, záznamů sjezdů, úložiště Firebase a možností smazání.",
   },
   delete: {
-    title: "Delete Account - River Diary",
+    title: "Smazání účtu - Vodácký deník",
     description:
-      "Instructions for requesting deletion of a River Diary account and associated app data.",
+      "Pokyny pro žádost o smazání účtu v aplikaci Vodácký deník a souvisejících dat aplikace.",
   },
 };
 

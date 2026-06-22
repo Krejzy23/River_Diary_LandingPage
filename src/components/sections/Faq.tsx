@@ -5,9 +5,9 @@ function Faq() {
   return (
     <section id="faq" className="mx-auto max-w-4xl px-5 py-16 md:px-8 lg:py-20">
       <SectionHeader
-        eyebrow="FAQ"
-        title="Review and support notes"
-        text="Short answers for testers, app review and users looking for privacy information."
+        eyebrow="Časté dotazy"
+        title="Poznámky pro kontrolu a podporu"
+        text="Krátké odpovědi pro testery, kontrolu aplikace a uživatele hledající informace o soukromí."
       />
       <div className="mt-10 divide-y divide-line overflow-hidden rounded-lg border border-line bg-white shadow-soft">
         {faqItems.map((item) => (
